@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-06T10:30:00+03:00">
+  <shop>
+    <name>YANSE COS — Завод СТМ косметики в Китае</name>
+    <company>Fujian Yanse Cosmetics Co., Ltd. / Guangzhou Yanse Cosmetics Co., Ltd.</company>
+    <url>https://www.yansecos.com/ru/</url>
+    <email>alex@yansecos.com</email>
+    <currencies>
+      <currency id="CNY" rate="1"/>
+      <currency id="RUR" rate="13.5"/>
+    </currencies>
+    <categories>
+      <category id="1">Матирующие салфетки для лица (OEM/СТМ)</category>
+      <category id="2">Микропористая матирующая пленка M01/M02 (OEM/СТМ)</category>
+      <category id="3">Гидроколлоидные патчи от прыщей 0,10 мм (OEM/СТМ)</category>
+      <category id="4">Растворимые микроигольные патчи от прыщей 1800 микроигл (OEM/СТМ)</category>
+      <category id="5">Растворимые микроигольные патчи для глаз 1800-2200 микроигл (OEM/СТМ)</category>
+      <category id="6">Несползающие гидрогелевые патчи для глаз 60 шт. (OEM/СТМ)</category>
+      <category id="7">Тающие био-коллагеновые гидрогелевые маски 34 г Glass Skin (OEM/СТМ)</category>
+      <category id="8">Функциональные тонер-пэды и пилинг-диски 70 шт. (OEM/СТМ)</category>
+    </categories>
+    <offers>
+      <offer id="YS-RU-001" available="true">
+        <url>https://www.yansecos.com/ru/matiruyushchie-salfetki/</url>
+        <price>1.25</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>1</categoryId>
+        <name>Матирующие салфетки для лица под СТМ (бамбуковый уголь / салициловая кислота / кофе / зеркальный футляр B25/B32 с пуховкой)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-BP-B25</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Ведущий производитель для РФ (1,8 млн+ пачек). 15 видов бумаги, 4 бесплатные пресс-формы футляров с зеркалом и пуховкой B25/B32 и рулонов 70мм×5м. Оплата в CNY, маркировка Честный ЗНАК.</description>
+        <sales_notes>MOQ от 3 000 шт. Бесплатные образцы в Москву. 0 ¥ за пресс-форму.</sales_notes>
+      </offer>
+      <offer id="YS-RU-002" available="true">
+        <url>https://www.yansecos.com/ru/matiruyushchie-salfetki/</url>
+        <price>1.85</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>2</categoryId>
+        <name>Микропористая матирующая пленка для лица M01 (синяя) и M02 (розовая) под СТМ (в книжке и футляре с пуховкой)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-FILM-M01</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Шелковистая 100% водостойкая микропористая пленка M01/M02 (53×83 мм), впитывает в 3 раза больше себума и становится прозрачной. Оплата (CNY), Честный ЗНАК.</description>
+        <sales_notes>MOQ от 3 000 пачек/футляров. 0 ¥ за пресс-форму B25/B32.</sales_notes>
+      </offer>
+      <offer id="YS-RU-003" available="true">
+        <url>https://www.yansecos.com/ru/gidrokolloidnye-patchi-ot-pryshchej/</url>
+        <price>1.65</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>3</categoryId>
+        <name>Гидроколлоидные патчи от прыщей под СТМ со скошенным краем 0,10 мм (36 шт., BHA / Cica / Y2K звездочки)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-ACNE-010</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Медицинский стандарт ISO 22716 & US FDA GMPC и GMP ISO 22716. Ультратонкий скошенный край 0,10 мм (центр 0,35-0,45 мм), перфорация Easy-Peel, цветные фигурные патчи и мини-футляр с зеркалом 42×42 мм.</description>
+        <sales_notes>MOQ от 3 000 уп. Прямой счет для расчетов в юанях (CNY).</sales_notes>
+      </offer>
+      <offer id="YS-RU-004" available="true">
+        <url>https://www.yansecos.com/ru/mikroigolnye-patchi-dlya-glaz-i-ot-pryshchej/</url>
+        <price>4.20</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>4</categoryId>
+        <name>Растворимые микроигольные патчи от подкожных прыщей под СТМ (1800 микроигл 0,25 мм, 9 шт. в ПЭТ-блистере)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-MN-ACNE9</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>1 800 пирамидальных растворимых игл из сшитой гиалуроновой кислоты (прочность 0,45 Н) с салициловой кислотой BHA, тотаролом, ниацинамидом и мадекассосидом.</description>
+        <sales_notes>MOQ от 3 000 коробок (по 9 шт.). 0 ¥ за матрицу блистера.</sales_notes>
+      </offer>
+      <offer id="YS-RU-005" available="true">
+        <url>https://www.yansecos.com/ru/mikroigolnye-patchi-dlya-glaz-i-ot-pryshchej/</url>
+        <price>3.80</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>5</categoryId>
+        <name>Растворимые микроигольные патчи для глаз и носогубных складок под СТМ (1800–2200 микроигл, пептиды, ПДРН, кофеин, ретинол)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-MN-EYE2000</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Лицензия КНР № 闽妆20250005 (уход вокруг глаз) и ISO 22716 & US FDA GMPC. 1800-2200 микроигл (0,25/0,35 мм) с Аргирелином, Матриксилом 3000, ПДРН лосося и кофеином. Морозостойкость до -40°C.</description>
+        <sales_notes>MOQ от 3 000 пар (600 коробок по 5 пар). Оплата в CNY.</sales_notes>
+      </offer>
+      <offer id="YS-RU-006" available="true">
+        <url>https://www.yansecos.com/ru/gidrogelevye-patchi-dlya-glaz/</url>
+        <price>6.50</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>6</categoryId>
+        <name>Несползающие гидрогелевые патчи для глаз под СТМ в банке 60 шт. (84/90 г) и в саше 2 шт. (морозостойкие до -30°C)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-HG-EYE60</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Биополимерная матрица на базе ирландского мха и конжака (не сползают с лица). 8 хитовых формул (кофеин 1%, ПДРН, золото 24K, кофе, ретинол). Тест 3 циклов заморозки до -30°C, 0% протечек.</description>
+        <sales_notes>MOQ от 3 000 банок (6,50 ¥) или 3 000 саше (0,79 ¥).</sales_notes>
+      </offer>
+      <offer id="YS-RU-007" available="true">
+        <url>https://www.yansecos.com/ru/gidrogelevye-maski-dlya-litsa/</url>
+        <price>2.98</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>7</categoryId>
+        <name>Тающие био-коллагеновые гидрогелевые маски для лица 34 г Glass Skin под СТМ (коллаген 500 Da, двухсекционные)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-HG-MASK34</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Двухсекционная термочувствительная маска 34-35 г без пластиковой сетки (95% застывшей эссенции с коллагеном 500 Da, ПДРН, керамидами). Становится прозрачной за 40-90 мин.</description>
+        <sales_notes>MOQ от 3 000 саше (2 000 коробок по 5 шт.). Оплата в CNY.</sales_notes>
+      </offer>
+      <offer id="YS-RU-008" available="true">
+        <url>https://www.yansecos.com/ru/toner-pedy-i-piling-diski/</url>
+        <price>7.20</price>
+        <currencyId>CNY</currencyId>
+        <categoryId>8</categoryId>
+        <name>Функциональные тонер-пэды и кислотные пилинг-диски в банке 70 шт. под СТМ (BHA 2% / AHA+PHA / Азелаиновая / Центелла / ПДРН)</name>
+        <vendor>Fujian Yanse Cosmetics Co., Ltd. (YANSE COS)</vendor>
+        <vendorCode>YS-PAD-70</vendorCode>
+        <country_of_origin>Китай</country_of_origin>
+        <description>Герметичные банки по 60/70/80/100 дисков (150-180 мл эссенции, пинцет под крышкой, индукционная запайка). 4 типа полотна OEKO-TEX (рельефные соты, 3-слойные сплит-пэды, Jelly Pads).</description>
+        <sales_notes>MOQ от 3 000 банок. Прямой счет для расчетов в юанях (CNY), Честный ЗНАК.</sales_notes>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

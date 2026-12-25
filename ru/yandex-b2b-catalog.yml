@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08T08:00:00+08:00">
+  <shop>
+    <name>YANSE COS (Янсе Косметикс — СТМ / OEM)</name>
+    <company>Fujian Yanse Cosmetics Co., Ltd. / Guangzhou Yanse Cosmetics Co., Ltd.</company>
+    <url>https://www.yansecos.com/ru/</url>
+    <email>alex@yansecos.com</email>
+    <currencies>
+      <currency id="CNY" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">C01 Матирующие салфетки для лица и футляры с пуховкой СТМ</category>
+      <category id="2">C02 Матирующая микропористая синяя пленка 3M и био-пленка PLA СТМ</category>
+      <category id="3">C03 Косметические гидроколлоидные патчи от прыщей и рулоны СТМ</category>
+      <category id="4">C04 Растворимые микроигольные патчи от прыщей СТМ</category>
+      <category id="5">C05 Микроигольные гиалуроновые патчи под глаза СТМ</category>
+      <category id="6">C06 Гидрогелевые патчи для глаз и вращающиеся баночки-слайсеры СТМ</category>
+      <category id="7">C07 Тающие био-коллагеновые гидрогелевые маски для лица 34 г СТМ</category>
+      <category id="8">C08 Косметика с ПДРН (PDRN лосося и веганский фито-PDRN) СТМ</category>
+      <category id="9">C09 Тонер-пэды и отшелушивающие пилинг-диски в банках СТМ</category>
+      <category id="10">C10 Полоски для очищения пор носа и 3-шаговые наборы СТМ</category>
+      <category id="11">C11 Биоцеллюлозные, наноцеллюлозные CNF и хитозановые маски СТМ</category>
+      <category id="12">C12 Стабилизированный гипохлоритный спрей 180 ppm HOCl и саше СТМ</category>
+      <category id="13">C13 Полотенца для мытья головы без воды и салфетки для челки СТМ</category>
+    </categories>
+    <offers>
+      <offer id="YANSE-RU-C01" available="true">
+        <url>https://www.yansecos.com/ru/matiruyushchie-salfetki/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/blotting_botanical_3m_atelier_v2-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C01-STM</vendorCode>
+        <name>Контрактное производство матирующих салфеток для лица (27 видов, пудровые без талька и футляр с зеркалом и пуховкой) под СТМ</name>
+        <description>Прямой завод YANSE COS (8 000 м² GMP ISO 22716, FSC и EUDR): 27 видов матирующей бумаги (конопля абака, лен, бамбуковый уголь, матча, пудровые листы 2-в-1 без талька) в книжках и сменных футлярах с зеркалом и клейкой пуховкой (0 ¥ за готовую пресс-форму). Прямые расчёты в юанях (CNY), маркировка Честный ЗНАК и документы для Декларации ТР ТС 009/2011.</description>
+        <sales_notes>MOQ от 3 000 упаковок. Бесплатные образцы за 48-72ч (доставка за счёт покупателя). Индивидуальный расчёт FOB/EXW в CNY за 15 минут.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 упаковок / футляров</param>
+        <param name="Готовые штампы и пресс-формы">50+ штампов книжек и 8 пресс-форм футляров с зеркалом (0 CNY)</param>
+        <param name="Сертификация РФ и ЕАЭС">Протоколы для Декларации ТР ТС 009/2011, ISO 22716 Bureau Veritas</param>
+        <param name="Взаиморасчёты">Прямая оплата в юанях (CNY) на счёт завода без посредников</param>
+      </offer>
+      <offer id="YANSE-RU-C02" available="true">
+        <url>https://www.yansecos.com/ru/matiruyushchaya-plenka-dlya-litsa-stm-oem/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.yansecos.com/assets/img/factory-2026/f28-guangzhou-yanse-hq-reception-lobby.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C02-3M</vendorCode>
+        <name>Оригинальная микропористая матирующая синяя пленка 3M и биоразлагаемая пленка Bio-PLA для лица под СТМ</name>
+        <description>Подлинная микропористая полипропиленовая пленка 3M Company (23-28 мкм, впитывание себума 6.80-7.10 г/г за 1.5 сек с мгновенным переходом в прозрачный вид, подтверждённый сертификат происхождения 3M COA), розовые листы с витамином E и компостируемая пленка Bio-PLA в диспенсерах и футлярах с пуховкой.</description>
+        <sales_notes>MOQ от 3 000 упаковок. Подтверждение подлинности сырья 3M. Расчёт в CNY за 15 минут.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 упаковок</param>
+        <param name="Толщина и пористость">23-28 мкм, субмикронные поры 0.15-0.40 мкм, водостойкость ≥42 МПа</param>
+        <param name="Морозостойкость при доставке в РФ">Выдерживает зимнюю транспортировку до -30°C без хрупкости</param>
+      </offer>
+      <offer id="YANSE-RU-C03" available="true">
+        <url>https://www.yansecos.com/ru/gidrokolloidnye-patchi-ot-pryshchej/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/04_hydrocolloid_beveled_edge_macro_1536x1024-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C03-HC</vendorCode>
+        <name>Косметические гидроколлоидные патчи от прыщей (скошенный край 0.10 мм, звездочки, цветная печать и рулоны) под СТМ</name>
+        <description>Косметические гидроколлоидные патчи для проблемной кожи: ультратонкий невидимый скошенный край 0.10 мм под макияж с S-образной насечкой подложки, 100+ готовых фигурных штампов (звездочки, сердечки, облака, голография — 0 ¥ за штамп) и отрезные рулоны с дизайном. Косметическое позиционирование для Wildberries, Ozon и сетей РФ.</description>
+        <sales_notes>MOQ от 3 000 саше / рулонов / футляров. 100+ готовых штампов бесплатно. Расчёт в CNY за 15 минут.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 упаковок / рулонов</param>
+        <param name="Геометрия патча">Край 0.10 мм, центр 0.30-0.38 мм, S-перфорация легкого снятия</param>
+        <param name="Зимняя стабильность адгезии">Сохранение адгезии после цикла заморозки -25°C / +40°C</param>
+        <param name="Регуляторный маршрут ЕАЭС">Косметические патчи по ТР ТС 009/2011 + DataMatrix Честный ЗНАК</param>
+      </offer>
+      <offer id="YANSE-RU-C04" available="true">
+        <url>https://www.yansecos.com/ru/mikroigolnye-patchi-dlya-glaz-i-ot-pryshchej/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C04-MN</vendorCode>
+        <name>Растворимые микроигольные патчи для проблемной кожи (гиалуроновая кислота, салициловая кислота, ниацинамид) СТМ</name>
+        <description>Вакуумное низкотемпературное микроформование (≤32°C, влажность цеха &lt;35% RH): 160–340 растворимых микроконусов высотой 350/450 мкм в азотном блистере PETG + фольга (Aw &lt; 0.25).</description>
+        <sales_notes>MOQ от 3 000 коробок. 3 готовые пресс-формы без оплаты оснастки.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 коробок</param>
+        <param name="Высота микроконусов">350 мкм / 450 мкм, прочность ≥0.38 Н/игла</param>
+      </offer>
+      <offer id="YANSE-RU-C05" available="true">
+        <url>https://www.yansecos.com/ru/patchi-s-mikroiglami-gialuronovye-ot-morshchin-i-podkozhnyh-pryshchej-stm-oem/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C05-MNEYE</vendorCode>
+        <name>Растворимые микроигольные патчи под глаза и для носогубных складок (пептиды, кофеин, PDRN) СТМ</name>
+        <description>Готовые пресс-формы MN-MJ-01/02/03-F (1 200 / 1 800 / 2 600 микроигл на пару, лицензия 闽妆20250005 с допуском для зоны вокруг глаз #).</description>
+        <sales_notes>MOQ от 3 000 пар (от 600 коробок по 5 пар). Бесплатные образцы за 72ч.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 пар</param>
+        <param name="Барьерная упаковка">Жесткий блистер PETG 0.45 мм в азотном фольгированном саше (WVTR &lt; 0.05)</param>
+      </offer>
+      <offer id="YANSE-RU-C06" available="true">
+        <url>https://www.yansecos.com/ru/vrashchayushchiesya-gidrogelevye-patchi-so-svezhim-srezom-stm-oem/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C06-EYE</vendorCode>
+        <name>Гидрогелевые патчи для глаз (банки 60 шт., трехцветные без вторичного саше и вращающаяся баночка-слайсер 100 мл) СТМ</name>
+        <description>Нескользящий растительный каррагинановый гидрогель с наноцеллюлозой CNF (модуль упругости G&apos; = 22 000–34 000 Па, синерезис &lt;0.15% при цикле заморозки -30°C / +45°C для зимней логистики в РФ). Доступны классические банки 60 патчей, тканевые патчи с логотипом и инновационная баночка-слайсер свежего среза.</description>
+        <sales_notes>MOQ от 3 000 банок. Морозостойкая формула -30°C для доставки в Россию зимой.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 банок / коробок</param>
+        <param name="Реология и морозостойкость">G&apos; 22 500-34 000 Па (не сползают с лица), цикл -30°C без расслоения</param>
+      </offer>
+      <offer id="YANSE-RU-C07" available="true">
+        <url>https://www.yansecos.com/ru/tayushchaya-kollagenovaya-gidrogelevaya-maska-34g-stm-oem/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C07-MASK34</vendorCode>
+        <name>Тающая ночная био-коллагеновая гидрогелевая маска для лица 34 г (переход из белой в прозрачную) под СТМ</name>
+        <description>Двухсекционная безсеточная гидрогелевая маска 34 г с низкомолекулярным коллагеном 300 Да, церамидами и PDRN: становится полностью прозрачной на коже за 40–180 минут, не течет и выдерживает зимнюю доставку в РФ.</description>
+        <sales_notes>MOQ от 3 000 коробок. Готовые анатомические формы лица, губ и шеи (0 ¥).</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 коробок</param>
+        <param name="Масса маски">34 г / 38 г двухсекционная без сетки</param>
+      </offer>
+      <offer id="YANSE-RU-C08" available="true">
+        <url>https://www.yansecos.com/ru/syvorotki-ampuly-kremy-i-maski-s-pdrn-polinukleotidy-lososya-i-fito-pdrn-stm-oem/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C08-PDRN</vendorCode>
+        <name>Косметическая серия с ПДРН (Sodium DNA лосося и веганский фито-PDRN центеллы/розы): сыворотки, пэды и маски СТМ</name>
+        <description>Наружные косметические формулы с высокоочищенным морским Sodium DNA и растительным Phyto-PDRN в формате сывороток, ампул, тонер-пэдов и гидрогелевых масок (ТР ТС 009/2011).</description>
+        <sales_notes>MOQ от 3 000 шт. Образцы за 72 часа. Оплата в CNY.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 единиц</param>
+      </offer>
+      <offer id="YANSE-RU-C09" available="true">
+        <url>https://www.yansecos.com/ru/toner-pedy-i-piling-diski/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C09-PADS</vendorCode>
+        <name>Пропитанные тонер-пэды и пилинг-диски в банках 60–70 шт. с пинцетом (AHA/BHA/PHA, центелла, транексамовая кислота) СТМ</name>
+        <description>18 готовых рецептур пропитки на двусторонних рельефных дисках OEKO-TEX Ø60/65 мм в индукционно запаянных банках с встроенным пинцетом в крышке.</description>
+        <sales_notes>MOQ от 3 000 банок. Срок производства 15–18 рабочих дней.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 банок</param>
+      </offer>
+      <offer id="YANSE-RU-C10" available="true">
+        <url>https://www.yansecos.com/ru/poloski-dlya-ochishcheniya-por-nosa/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>10</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C10-NOSE</vendorCode>
+        <name>Угольные и ночные гидроколлоидные полоски для носа + 3-шаговые наборы от черных точек СТМ</name>
+        <description>Классические угольные полоски глубокого очищения пор, деликатные ночные гидроколлоидные полоски XL 86×36 мм и 3-этапные наборы с лосьоном-дезинкрустантом pH 8.4 и 100 салфетками.</description>
+        <sales_notes>MOQ от 3 000 коробок / наборов. Морозостойкие формулы -25°C.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 коробок / наборов</param>
+      </offer>
+      <offer id="YANSE-RU-C11" available="true">
+        <url>https://www.yansecos.com/ru/tkanevye-i-biotsellyuloznye-maski/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>11</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C11-SHEET</vendorCode>
+        <name>Тканевые маски на 8 основах (кокосовая биоцеллюлоза, наноцеллюлоза CNF, Tencel и хитозан) под СТМ</name>
+        <description>Листовые маски премиум-класса на ферментированной биоцеллюлозе, растительной наноцеллюлозе CNF и хитозане (включая веганский грибной хитозан; двухкамерный хитозановый патч разработан, розничная упаковка на финальном согласовании).</description>
+        <sales_notes>MOQ от 3 000 коробок. Полное досье для ТР ТС 009/2011.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 коробок</param>
+      </offer>
+      <offer id="YANSE-RU-C12" available="true">
+        <url>https://www.yansecos.com/ru/gipokhloritnyj-sprej-ot-akne/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>12</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C12-HOCL</vendorCode>
+        <name>Стабилизированный гипохлоритный мист для лица 150–180 ppm HOCl (pH 4.8–5.3) и фольгированные саше-пробники СТМ</name>
+        <description>Стабильность 18–24 месяца благодаря УФ-защитным флаконам и распылителям 0.12 мл без металлической пружины в контакте с раствором, а также 4-шовные саше-пробники сывороток.</description>
+        <sales_notes>MOQ от 3 000 флаконов / 10 000 саше. Безопасная авиадоставка Non-DG.</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 флаконов / 10000 саше</param>
+      </offer>
+      <offer id="YANSE-RU-C13" available="true">
+        <url>https://www.yansecos.com/ru/polotentse-dlya-mytya-golovy-bez-vody/</url>
+        <currencyId>CNY</currencyId>
+        <categoryId>13</categoryId>
+        <picture>https://www.yansecos.com/assets/img/og/og-default-1200x630.jpg</picture>
+        <vendor>YANSE COS</vendor>
+        <vendorCode>YS-C13-HAIR</vendorCode>
+        <name>Полотенца и 5-пальцевые перчатки для мытья головы без воды + сухие салфетки от жирности челки под СТМ</name>
+        <description>Альтернатива аэрозольным сухим шампуням (0% бензола, 100% разрешение для авиаперевозки и ручной клади): бамбуковые перчатки/полотенца 75–90 г/м² с мицеллярными аминокислотами без белого налета на темных волосах и книжки салфеток для челки из абаки.</description>
+        <sales_notes>MOQ от 3 000 упаковок. Двойная лицензия фабрики (косметика 闽妆20250005 + гигиена 2026-030001).</sales_notes>
+        <country_of_origin>Китай</country_of_origin>
+        <param name="Минимальный тираж (MOQ)">3000 упаковок</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
